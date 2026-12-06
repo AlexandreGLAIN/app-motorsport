@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:45:34.221Z",
+  "generatedAt": "2026-12-06T12:43:07.547Z",
   "seasons": [
     2026,
     2027
@@ -8547,7 +8547,7 @@
       "location": "Portugal",
       "label": "Qualifications 2",
       "kind": "qualifying",
-      "startUtc": "2026-11-21T11:15:00.000Z",
+      "startUtc": "2026-11-21T11:20:00.000Z",
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:motogp"
@@ -8560,7 +8560,7 @@
       "location": "Portugal",
       "label": "Course sprint",
       "kind": "sprint",
-      "startUtc": "2026-11-21T15:00:00.000Z",
+      "startUtc": "2026-11-21T14:30:00.000Z",
       "durationMin": 45,
       "timeTbd": false,
       "source": "sportstimes:motogp"
@@ -8625,7 +8625,7 @@
       "location": "Doha",
       "label": "Essais libres",
       "kind": "practice",
-      "startUtc": "2026-11-27T09:00:00.000Z",
+      "startUtc": "2026-11-27T08:00:00.000Z",
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:f2"
@@ -8651,7 +8651,7 @@
       "location": "Doha",
       "label": "Qualifications",
       "kind": "qualifying",
-      "startUtc": "2026-11-27T13:00:00.000Z",
+      "startUtc": "2026-11-27T12:00:00.000Z",
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:f2"
@@ -8722,19 +8722,6 @@
       "source": "sportstimes:motogp"
     },
     {
-      "id": "f2-2026-r13-course-sprint",
-      "seriesId": "f2",
-      "round": 13,
-      "eventName": "Doha",
-      "location": "Doha",
-      "label": "Course sprint",
-      "kind": "sprint",
-      "startUtc": "2026-11-28T10:00:00.000Z",
-      "durationMin": 45,
-      "timeTbd": false,
-      "source": "sportstimes:f2"
-    },
-    {
       "id": "motogp-2026-r22-qualifications-2",
       "seriesId": "motogp",
       "round": 22,
@@ -8746,6 +8733,19 @@
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:motogp"
+    },
+    {
+      "id": "f2-2026-r13-course-sprint",
+      "seriesId": "f2",
+      "round": 13,
+      "eventName": "Doha",
+      "location": "Doha",
+      "label": "Course sprint",
+      "kind": "sprint",
+      "startUtc": "2026-11-28T13:15:00.000Z",
+      "durationMin": 45,
+      "timeTbd": false,
+      "source": "sportstimes:f2"
     },
     {
       "id": "motogp-2026-r22-course-sprint",
@@ -8846,7 +8846,7 @@
       "location": "Yas Marina",
       "label": "Essais libres",
       "kind": "practice",
-      "startUtc": "2026-12-04T07:55:00.000Z",
+      "startUtc": "2026-12-04T07:05:00.000Z",
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:f2"
@@ -8872,7 +8872,7 @@
       "location": "Yas Marina",
       "label": "Qualifications",
       "kind": "qualifying",
-      "startUtc": "2026-12-04T11:55:00.000Z",
+      "startUtc": "2026-12-04T11:00:00.000Z",
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:f2"
@@ -8891,19 +8891,6 @@
       "source": "sportstimes:f1"
     },
     {
-      "id": "f2-2026-r14-course-sprint",
-      "seriesId": "f2",
-      "round": 14,
-      "eventName": "Yas Marina",
-      "location": "Yas Marina",
-      "label": "Course sprint",
-      "kind": "sprint",
-      "startUtc": "2026-12-05T06:35:00.000Z",
-      "durationMin": 45,
-      "timeTbd": false,
-      "source": "sportstimes:f2"
-    },
-    {
       "id": "f1-2026-r23-essais-libres-3",
       "seriesId": "f1",
       "round": 23,
@@ -8915,6 +8902,19 @@
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:f1"
+    },
+    {
+      "id": "f2-2026-r14-course-sprint",
+      "seriesId": "f2",
+      "round": 14,
+      "eventName": "Yas Marina",
+      "location": "Yas Marina",
+      "label": "Course sprint",
+      "kind": "sprint",
+      "startUtc": "2026-12-05T12:15:00.000Z",
+      "durationMin": 45,
+      "timeTbd": false,
+      "source": "sportstimes:f2"
     },
     {
       "id": "f1-2026-r23-qualifications",
@@ -8937,7 +8937,7 @@
       "location": "Yas Marina",
       "label": "Course principale",
       "kind": "race",
-      "startUtc": "2026-12-06T06:40:00.000Z",
+      "startUtc": "2026-12-06T09:15:00.000Z",
       "durationMin": 60,
       "timeTbd": false,
       "source": "sportstimes:f2"
